@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>links</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            color: red;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:visited {
+            color: darkred;
+        }
+
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: yellow;
+        }
+
+        a::after {
+            content: ' [link]';
+            text-decoration: none;
+            font-weight: normal;
+            color: darkgray;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <p>A tag <mark>a</mark> é usada para transformar frase em link, nela colocamos o hover (:); o <mark>:visited</mark> para um link já visitado; o <mark>:active</mark> para q ao clica-lo mude a cor; e definimos text-decorations como underline também.</p>
+    <h1>Pseudo-Elementos</h1>
+    <p>Usado com <strong>(::)</strong> ele permite adicionar elementos pontuais sem escrever no HTML, como por exemplo sim no meu caso foi colocado como um adicional q acontece depois </p>
+    <h3>Ex:</h3>
+    <ul>
+        <li><a href="https://gustavoguanabara.github.io/">Repositório GitHub</a></li>
+        <li><a href="https://www.youtube.com/cursoemvideo">Canal do Youtube</a></li>
+        <li><a href="https://www.cursoemvideo.com/">Site do Cursoemvideo</a></li>
+    </ul>
+</body>
+</html>

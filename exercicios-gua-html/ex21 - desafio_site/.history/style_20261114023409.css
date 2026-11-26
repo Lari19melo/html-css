@@ -1,0 +1,121 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'idroid';
+    src: url(fontes/idroid.otf) format('opentype'); 
+}
+
+body {
+    margin: 0px;
+    background-color: rgb(134, 231, 165);
+    height: 100%px;
+}
+header {
+    background:linear-gradient(to bottom, rgb(137, 213, 137), rgb(42, 73, 44));
+    height: 200px;
+    color: white;
+ 
+}
+
+header > h1 {
+    margin: 0px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+header > p {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav > a {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 10px;
+
+  
+}
+
+main {
+    background-color: rgb(134, 231, 165);
+    height: 100%px;
+}
+
+article {
+    background-color: white;
+    margin: auto;
+    padding: 15px;
+    width: 700px;
+    height: 100%;
+    box-shadow: 0px 2px 4px 1px rgba(0, 0, 0, 0.358);
+}
+
+article > h1 {
+    font-family: 'idroid';
+    color: rgb(66, 123, 66);
+    margin: auto;
+    padding: 15px;
+    width: 100%;
+    
+}
+
+article > h2 {
+    font-family: 'idroid';
+    color: rgb(66, 123, 66);
+    background:linear-gradient(to right, rgba(165, 234, 165, 0.632), white);
+    margin: 15px;
+    padding: 0px 10px;
+}
+article > p {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+    padding: 15px;
+    text-align: justify;
+   
+}
+
+#bug
+
+span {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.youtube {
+    background-color: darkgreen;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.bloco > h3 {
+    background-color: rgb(89, 138, 89);
+    color: white;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.bloco {
+    background-color: rgb(188, 239, 204);
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 15px;
+    padding: 0px;
+    
+}
+
+footer {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+    background-color: darkgreen;
+    padding: 1px 10px 1px 10px;
+    margin: 15px 0px;
+}

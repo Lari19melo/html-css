@@ -1,0 +1,23 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(223, 173, 225);
+}
+
+h1, h2, h3 {
+    font-family: 'Times New Roman', Times, serif;
+}
+h1 {
+    text-align: center;
+    color: rgb(66, 11, 91);
+    b
+}
+
+h2 {
+  color: rgb(9, 9, 123);
+}
+
+h3 {
+    color: red;
+}

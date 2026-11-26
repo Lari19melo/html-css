@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes Externas</title>
+    <style>
+        @font-face {
+            font-family: 'cherish';
+            src: url('fonts/Cherish\ Free.otf') format('opentype'), url('fonts/Cherish\ Free.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(249, 198, 159);
+        }
+
+        h1, h2, h3 {
+            font-family: cherish, 'Times New Roman', Times, serif;
+            font-size: 2em;
+        }
+        mark {
+            background-color: rgb(252, 118, 118);
+        }
+    </style>
+</head>
+<body>
+    <h1>Fontes Externas</h1>
+    <h2>Site: Dafont</h2>
+    <h3>Adicionar a fonte</h3>
+    <p>Para adicionar a fonte utilizamos dentro de style <mark>@font-face</mark> no topo, colocamos <strong>font-family</strong> e <strong>src</strong> com <strong>url</strong>: nome da fonte e <strong>format</strong>: formato dela q pode ser:</p>
+    <ul>
+        <li><strong>opentype (otf)</strong></li>
+        <li><strong>truetype (ttf)</strong></li>
+        <li>embedded-opentype</li>
+        <li>truetype-aat (apple advanced typography)</li>
+        <li>svg</li>
+    </ul>
+    <h2>Recomendações</h2>
+    <p>Colocar as fontes em uma pasta separada chamada <mark>fonts</mark> para organização; </p>
+
+
+</body>
+</html>

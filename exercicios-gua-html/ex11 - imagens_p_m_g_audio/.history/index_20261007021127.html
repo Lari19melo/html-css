@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML5</title>
+</head>
+<body>
+    <H1>Imagem dinâmica</H1>
+    <p>Tente abrir esse site em vários dispositivos diferentes ou simplesmente aumente e diminua o tamanho do seu navegador.</p>
+    <p>Tag <mark>PICTURE</mark> com source media com o tamanho maximo da imagem e no srcset colocar a imagem q substitua quando a janela diminui e no type png.</p>
+    <p>criando outro <mark>source acima do outro</mark> podemos colocar uma imagem ainda menor.</p>
+    <picture>
+        <source media="(max-width:750px )" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1000px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="Imagem flexível">
+    </picture>
+    <h1>Reproduzindo Áudio</h1>
+    <p>Vamos aprender a reproduzir áudios em HTML5.</p>
+    <p>Tag <mark>AUDIO</mark> para adiciona-lo, controls para aparecer a faixa com play e autoplay ele inicia a tocar.</p>
+    <audio src="midia/guanacast-33.mp3" controls autopla></audio>
+    <h3>Outra maneira de adicionar audio</h3>
+    <p>Tag <mark>AUDIO</mark> dentro com source src com tipos 
+    <ol>
+        <li>mp3</li>
+    </ol></p>
+    <audio preload="metadata" autopla controls loop>
+        <source src="midia/guanacast-33.mp3" type="audio/mpeg">
+        <source src="midia/guanacast-33.ogg" type="audio/ogg">
+        <source src="midia/guanacast-33.wav" type="audio/wav">
+        <p>Infelizmente o seu navegador não carrega esse audio</p>
+    </audio>
+   
+</body>
+</html>
