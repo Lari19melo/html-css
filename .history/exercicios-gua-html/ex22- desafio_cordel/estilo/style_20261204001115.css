@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+
+}
+
+html, body {
+    min-height: 100vh;
+    background-color: darkgray;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+header > h1 {
+    padding: 50px;
+    /*text-transform: uppercase; deixa as letras maiusculas gritantes*/
+    font-variant: small-caps; /*Maiusculas porem melhor visualmente*/
+}
+
+header > p {
+    paddi
+}

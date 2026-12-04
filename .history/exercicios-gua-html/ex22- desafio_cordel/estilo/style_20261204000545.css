@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+header > h1 {
+
+}
+
+header > p {
+
+}
