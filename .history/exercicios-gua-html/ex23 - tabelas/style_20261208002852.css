@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+
+section {
+    background-color: rgb(252, 224, 239);
+    padding: 10px;
+    margin: 10px;
+
+}
+
+section > h1{
+    text-align: center;
+    background-color: rgba(246, 192, 199, 0.815);
+    padding: 10px;
+    margin: 10px;
+}
+
+table {
+   width: 400px;
+}
+
+td {
+    border: 1px solid black;
+    padding: ;
+}

@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+
+section {
+    background-color: bisque;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+section > h1{
+    text-align: center;
+    background-color: rgba(234, 141, 154, 0.815);
+}

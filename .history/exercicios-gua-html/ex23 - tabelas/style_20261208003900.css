@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+
+section {
+    background-color: rgb(252, 224, 239);
+    padding: 10px;
+    margin: 10px;
+    margin-bottom: 30px;
+
+}
+
+section > h1{
+    text-align: center;
+    background-color: rgba(246, 192, 199, 0.815);
+    padding: 10px;
+    margin: 10px;
+   
+}
+
+table {
+   width: 400px;
+   border-collapse: separate;
+}
+
+tr.linha {
+    background-color:  rgba(246, 192, 199, 0.815);
+}
+
+td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+td.dado {
+    background-color: rgb(169, 118, 215);
+}
